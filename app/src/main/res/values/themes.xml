@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme. Uses Theme.Material3 since the app is a Compose app. -->
+    <style name="Theme.Sentra" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- Compose handles its own theming; this is only needed for the system window -->
+    </style>
+</resources>

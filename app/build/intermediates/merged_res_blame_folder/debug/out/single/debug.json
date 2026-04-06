@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "com.sentra.app-merged_res-63:/xml_data_extraction_rules.xml.flat",
+        "source": "com.sentra.app-main-65:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.sentra.app-merged_res-63:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.sentra.app-main-65:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.sentra.app-merged_res-63:/mipmap-anydpi_ic_launcher_foreground.xml.flat",
+        "source": "com.sentra.app-main-65:/mipmap-anydpi/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.sentra.app-merged_res-63:/mipmap-anydpi_ic_launcher.xml.flat",
+        "source": "com.sentra.app-main-65:/mipmap-anydpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.sentra.app-merged_res-63:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.sentra.app-main-65:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.sentra.app-merged_res-63:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.sentra.app-main-65:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.sentra.app-merged_res-63:/mipmap-anydpi_ic_launcher_round.xml.flat",
+        "source": "com.sentra.app-main-65:/mipmap-anydpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.sentra.app-merged_res-63:/xml_backup_rules.xml.flat",
+        "source": "com.sentra.app-main-65:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.sentra.app-merged_res-63:/mipmap-anydpi-v26_ic_launcher_foreground.xml.flat",
+        "source": "com.sentra.app-main-65:/mipmap-anydpi-v26/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.sentra.app-merged_res-63:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.sentra.app-main-65:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.sentra.app-merged_res-63:/xml_accessibility_service_config.xml.flat",
+        "source": "com.sentra.app-main-65:/xml/accessibility_service_config.xml"
+    }
+]

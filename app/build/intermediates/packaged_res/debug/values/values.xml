@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#1A1A2E</color>
+    <string name="accessibility_service_description">Used to detect volume button patterns for emergency SOS activation even when the app is in the background.</string>
+    <string name="accessibility_service_label">Sentra Volume Trigger</string>
+    <string name="app_name">Sentra</string>
+    <style name="Theme.Sentra" parent="android:Theme.Material.Light.NoActionBar">
+        
+    </style>
+</resources>

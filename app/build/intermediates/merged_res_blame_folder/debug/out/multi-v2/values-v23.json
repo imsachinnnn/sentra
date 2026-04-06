@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.sentra.app-mergeDebugResources-61:/values-v23/values-v23.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\sachi\\.gradle\\caches\\transforms-4\\18671fff7e9724e2cce804609ce902da\\transformed\\work-runtime-2.9.0\\res\\values-v23\\values-v23.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,121",
+                        "endColumns": "65,62",
+                        "endOffsets": "116,179"
+                    }
+                }
+            ]
+        }
+    ]
+}

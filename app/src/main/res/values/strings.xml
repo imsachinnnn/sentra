@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Sentra</string>
+    <string name="accessibility_service_label">Sentra Volume Trigger</string>
+    <string name="accessibility_service_description">Used to detect volume button patterns for emergency SOS activation even when the app is in the background.</string>
+</resources>
